@@ -50,9 +50,9 @@
  🗨 Disscustion + 💥TrubleShooting
 </summary>
 <ul>
-<li><a href="/"> 2024-02-19 스크럼 </a></li>
-<li><a href="/"> 2024-02-19 스크럼 </a></li>
-<li><a href="/"> 2024-02-19 스크럼 </a></li>
+<li><a href="/"> react-router-dom 의 route 설정사 lazy 로딩을 할 때 조금 다르게 설정 </a></li>
+<li><a href="/"> 추상화(Component 쪼개기) 실패로 디렉토리구조 전면 수정 </a></li>
+<li><a href="/"> 파일의 대소문자를 변경에 따른 vercel 배포 오류 </a></li>
 
 </ul>
 </details>
@@ -61,12 +61,12 @@
 ☝ Ground Rule
 --------------------
 
-* Team Rule
-* GitHub Rule
-* Commit Convention
-* Coding Convention
-*
-
+<ul>
+<li><a href="/"> Team Rule </a></li>
+<li><a href="/"> GitHub Rule </a></li>
+<li><a href="/"> Commit Convention </a></li>
+<li><a href="/"> Coding Convention </a></li>
+</ul>
 
 
 
