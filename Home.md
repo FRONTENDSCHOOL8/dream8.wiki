@@ -2,13 +2,13 @@
 ------------------------------
 📆 Planning
 ---------------------
-
-* 🛠 Skill spec
-* 📑 Feature list
-* 🎬 Demo
-* 🖼 Prototype
-* 📚 Notion
-
+<ul>
+<li><a href="/"> 🛠 Skill spec </a></li>
+<li><a href="/"> 📑 Feature list </a></li>
+<li><a href="/"> 🎬 Demo </a></li>
+<li><a href="/"> 🖼 Prototype </a></li>
+<li><a href="/"> 📚 Notion </a></li>
+</ul>
 
 🤝Agile Process
 ---------------
@@ -17,6 +17,15 @@
 <summary>
 🙆‍♀️scrum
 </summary>
+스크럼?
+스크럼에서는 팀에서 정의한 주기로 실제 동작하는 제품을 만들면서 개발을 진행하는데, 아래는 스크럼 진행시 나타나는 중요 요소이다.
+
+제품 백로그(Product Backlog) : 개발할 제품에 대한 요구 사항 목록
+스프린트(Sprint) : 팀에서 정한 반복적인 개발 주기
+스프린트 계획 회의(Sprint Planning Meeting) : 스프린트 목표와 스프린트 백로그를 계획하는 회의
+스프린트 백로그(Sprint Backlog) : 각각의 스프린트 목표에 도달하기 위해 필요한 작업 목록
+일일 스크럼 회의(Daily Scrum Meeting) : 날마다 진행되는 진척 상황 미팅
+실행 가능한 제품(Shippable Product) 개발 : 스프린트 결과로써 나오는 실행 가능한 제품
 <ul>
 <li><a href="/"> 2024-02-19 스크럼 </a></li>
 <li><a href="/"> 2024-02-19 스크럼 </a></li>
@@ -36,6 +45,20 @@
 </ul>
 </details>
 
+<details>
+<summary>
+ 🗨 Disscustion + 💥TrubleShooting
+<ul>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+</ul>
+</summary>
+<ul>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+
+</ul>
+</details>
 
 
 ☝ Ground Rule
