@@ -48,9 +48,6 @@
 <details>
 <summary>
  🗨 Disscustion + 💥TrubleShooting
-<ul>
-<li><a href="/"> 2024-02-19 스크럼 </a></li>
-</ul>
 </summary>
 <ul>
 <li><a href="/"> 2024-02-19 스크럼 </a></li>
