@@ -1,5 +1,12 @@
 📂Dream Wiki
 ------------------------------
+
+👨‍👩‍👧‍👦Introducing the team
+
+<ul>
+<li> Project Name </li>
+<li> 📑 Team Member </li>
+</ul>
 📆 Planning
 ---------------------
 <ul>
