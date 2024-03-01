@@ -27,11 +27,12 @@
 </ul>
 
 
+---------------------
+
 
 📆 Planning
 
 
----------------------
 <ul>
 <li><a href="/"> 🛠 Skill spec </a></li>
 <li><a href="/"> 📑 Feature list </a></li>
@@ -40,8 +41,12 @@
 <li><a href="/"> 📚 Notion </a></li>
 </ul>
 
-🤝Agile Process
+
 ---------------
+
+
+🤝Agile Process
+
 
 <details>
 <summary>
@@ -87,9 +92,11 @@
 </ul>
 </details>
 
+--------------------
+
 
 ☝ Ground Rule
---------------------
+
 
 <ul>
 <li><a href="/"> Team Rule </a></li>
