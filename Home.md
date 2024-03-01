@@ -5,7 +5,7 @@
 
 <ul>
 <li> Project Name </li>
-<li> 📑 Team Member </li>
+<li> Team Member </li>
 </ul>
 📆 Planning
 ---------------------
