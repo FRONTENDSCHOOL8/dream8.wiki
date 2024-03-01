@@ -25,7 +25,12 @@
 
 </li>
 </ul>
+
+
+
 📆 Planning
+
+
 ---------------------
 <ul>
 <li><a href="/"> 🛠 Skill spec </a></li>
