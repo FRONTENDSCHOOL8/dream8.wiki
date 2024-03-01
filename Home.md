@@ -13,6 +13,16 @@
 🤝Agile Process
 ---------------
 
+<details>
+<summary>
+🙆‍♀️scrum
+</summary>
+<ul>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+<li><a href="/"> 2024-02-19 스크럼 </a></li>
+</ul>
+</details>
 
 
 
